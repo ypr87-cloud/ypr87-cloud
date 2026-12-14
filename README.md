@@ -1,16 +1,17 @@
-## Hi there 👋
+## Welcome! 
 
-<!--
-**ypr87-cloud/ypr87-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- My name is Yre, a Cybersecurity Student who is here to learn something new everyday. Follow me through my journey as I learn all things Cyber!
+- 🔭 Current Projects:
+Stovepipe, My own Vulnerability Scanner written in Python
+TopBot, an automated Web-hook Auditor for Active Directory
+- 🌱 My Certifications: 
+COMPTIA Security+
+COMPTIA TECH+
+- 👯 Certifications I am Working on:
+COMPTIA Network+
+CCNA
+PCEP
+PCAP
+- ⚡ Fun fact: 
+Cheesecake is my favorite Dessert :)
